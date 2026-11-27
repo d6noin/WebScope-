@@ -32,7 +32,7 @@ WebScope aims to make web intelligence and defensive security analysis more acce
 
 Clone the repository:
 
-git clone https://github.com/USERNAME/WebScope.git
+git clone https://github.com/d6noin/WebScope.git
 cd WebScope
 
 Install dependencies:
@@ -118,7 +118,7 @@ WebScope — это открытый Python-инструмент командн�
 
 Клонирование репозитория:
 
-git clone https://github.com/USERNAME/WebScope.git
+git clone https://github.com/d6noin/WebScope.git
 cd WebScope
 
 Установка зависимостей:
